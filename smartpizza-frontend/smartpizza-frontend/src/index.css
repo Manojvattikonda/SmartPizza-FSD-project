@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.navbar {
+  background-color: #222;
+  color: white;
+  padding: 15px 25px;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.button-group {
+  padding: 15px;
+}
+
+.button-group button {
+  margin-right: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.page-title {
+  text-align: center;
+}
+
+.pizza-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.pizza-card {
+  width: 280px;
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+}
+
+.pizza-card button {
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+}
